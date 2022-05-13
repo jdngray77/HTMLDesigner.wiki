@@ -9,11 +9,11 @@ Try as much as possible to resolve issues automatically, and only provide warnin
 - Make it next to impossible for the user to fuck up the project.
 
 Local version control and recoverability on the level of robustness of Time Machine.
-    - Auto saves
-    - backups
-    - exit saves
-    - undo
-    - revert to open
+- - Auto saves
+- - backups
+- - exit saves
+- - undo
+- - revert to open
 
 
 
