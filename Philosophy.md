@@ -1,6 +1,7 @@
 # For the user
 - Handle problems.
-> It just works.
+
+"*It just works.*"
 
 Try as much as possible to resolve issues automatically, and only provide warnings unless it's absolutely necessary to show the user an error.
 
