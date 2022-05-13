@@ -39,6 +39,11 @@ Review feedback, and generally make your files nice to read.
   - Document everything well
   - Check files contain the copy-write header
 
+- Document
+  - Build Dokka documentation
+  - Check it
+  - Create or update a wiki page/s for the feature.
+
 - Pull request to `beta`
   - Write `closes #issueNo` at the top.
   - Describe your changes and anything of note.
