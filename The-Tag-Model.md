@@ -1,3 +1,13 @@
+
+> This page is Deprecated. JSoup is now used in place of the Tag Model.
+____
+> This page is Deprecated. JSoup is now used in place of the Tag Model.
+____
+> This page is Deprecated. JSoup is now used in place of the Tag Model.
+____
+
+
+
 HTML Designer models a HTML document tag-by-tag with a custom proprietary representation.
 
 # Tags
