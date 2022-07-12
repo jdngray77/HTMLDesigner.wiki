@@ -1,3 +1,5 @@
+
+# Events 
 The IDE uses a single global subscription model for event listeners, called the [Event Notifier](https://github.com/jdngray77/HTMLDesigner/blob/beta/src/com/jdngray77/htmldesigner/backend/EventNotifier.kt).
 
 This Event Notifier makes it really easy for any object, anywhere in the IDE, to *subscribe* to an event.
@@ -6,7 +8,7 @@ It's similar to the event listener systems that you'll have used in Java framewo
 
 > *The full list of events can be found [here](https://github.com/jdngray77/HTMLDesigner/blob/beta/src/com/jdngray77/htmldesigner/backend/EventNotifier.kt#L26).*
 
-# Subscribing to an event
+## Subscribing to an event
  1. Implement the [Subscriber](https://github.com/jdngray77/HTMLDesigner/blob/4c4209e5e80f248178f6aef635f4ec6c6bfc8c14/src/com/jdngray77/htmldesigner/backend/EventNotifier.kt#L53) interface.
 
 ``` Kotlin
