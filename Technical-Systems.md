@@ -56,6 +56,21 @@ Optionally, if subscribed to multiple events, you can use the parameter to perfo
 
 ```
 
+## Notifying an event
+
+Notifications can easily be propagated with `EventNotifier#notifyEvent`
+
+```Kotlin
+EventNotifer.notifyEvent(EventType.XXX)
+```
+
+or, if writing in Kotlin, enum extension method for less boilerplate (as of [`871f70e`])(https://github.com/jdngray77/HTMLDesigner/commit/871f70e46c4c8d9c29c2db728dc3bb3a2c1da309)
+
+```Kotlin
+EventType.XXX.notify()
+```
+
+
 # The Editor Model 
 
 The IDE opens HTML documents into a [`DocumentEditor`](https://github.com/jdngray77/HTMLDesigner/blob/beta/src/com/jdngray77/htmldesigner/frontend/DocumentEditor.kt), which is displayed within a tab in the centre of the IDE
