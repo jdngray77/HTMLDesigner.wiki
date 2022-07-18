@@ -64,7 +64,7 @@ Notifications can easily be propagated with `EventNotifier#notifyEvent`
 EventNotifer.notifyEvent(EventType.XXX)
 ```
 
-or, if writing in Kotlin, enum extension method for less boilerplate (as of [`871f70e`])(https://github.com/jdngray77/HTMLDesigner/commit/871f70e46c4c8d9c29c2db728dc3bb3a2c1da309)
+or, if writing in Kotlin, use the enum extension method for less boilerplate (as of [`871f70e`](https://github.com/jdngray77/HTMLDesigner/commit/871f70e46c4c8d9c29c2db728dc3bb3a2c1da309))
 
 ```Kotlin
 EventType.XXX.notify()
