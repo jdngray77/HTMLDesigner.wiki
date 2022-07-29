@@ -58,6 +58,8 @@ This notifies the editor when the user has edited the control
 
 ### 3 : Implement the getters and setters.
 
+> N.B : The value received with the setter may be null.
+
 ```Kotlin
     override fun setValue(value: Color?) {
         (editor as ColorPicker).value = value
