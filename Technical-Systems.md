@@ -75,9 +75,12 @@ EventType.XXX.notify()
 
 The IDE opens HTML documents into a [`DocumentEditor`](https://github.com/jdngray77/HTMLDesigner/blob/beta/src/com/jdngray77/htmldesigner/frontend/DocumentEditor.kt), which is displayed within a tab in the centre of the IDE
 
-A `DocumentEditor` is a wrapper containing a document which may be edited, a `WebView` to render it a small handful of logistical parts to help with the editing (Such as a reference to the selected tag, document saving, and a dirty flag to prevent losing changes when quitting.).  It does not, however, manipulate the document.
+A `DocumentEditor` is a wrapper containing : 
+ - a document which may be edited
+ - a `WebView` to render it 
+ - And a small handful of logistical parts to help with the editing (Such as a reference to the selected tag, document saving, and a dirty flag to prevent losing changes when quitting.).  
 
-Document read and writes are achieved through the [`MVC`](https://github.com/jdngray77/HTMLDesigner/blob/beta/src/com/jdngray77/htmldesigner/MVC.kt), and notifications of document change / edits are archived through the EventNotification service.
+The document editor does not, however, manipulate the document. Document read and writes are achieved through the [`MVC`](https://github.com/jdngray77/HTMLDesigner/blob/beta/src/com/jdngray77/htmldesigner/MVC.kt), and notifications of document change / edits are archived through the EventNotification service.
 
 The IDE surrounding the `DocumentEditor` is automatically updated using the Event system when documents are edited or switched between, so it always represents and modifies the currently selected `DocumentEditor`.
 
