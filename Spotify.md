@@ -105,4 +105,4 @@ We *do* store on disk :
 
 This information is **only** used to connect, display to **you**, and control your playback.
 
-We honestly don't care about what artists you follow.
+We honestly don't care about what artists you follow. We never share it with anyone, and it stays on your computer.
