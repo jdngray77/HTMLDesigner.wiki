@@ -22,6 +22,19 @@ As the project is open source, we will not ship any API keys with the IDE for se
  - Read and agree with the ToS.
  - Click 'create'
 
+### Configuring the callback
+
+Later on, you'll receive an authorisation code. Spotify needs to know where to send it.
+
+ - Click 'Edit Settings'
+ - Copy and paste `https://jordantgray.uk/SplashX6/spotify-callback` into the 'Redirect URL' section
+ - Click 'add'
+
+![Screen Shot 2022-08-13 at 19 28 07](https://user-images.githubusercontent.com/50697488/184506470-41c0bac9-a61f-4540-a7ae-8d77de4a8225.png)
+
+
+ - Click 'save'
+
 ### Obtain the keys
 
  - Locate the 'Client ID'
