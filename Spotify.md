@@ -1,4 +1,4 @@
-HTML Designer has the ability to interface with your Spotify playback from within the IDE, with two limitations :
+HTML Designer has the ability to interface with your Spotify playback from within the IDE, with three limitations :
 
  - *You must have spotify premium*
  - *You must have a spotify client to listen through*
