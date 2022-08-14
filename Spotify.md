@@ -27,6 +27,9 @@ As the project is open source, we will not ship any API keys with the IDE for se
 Later on, you'll receive an authorisation code. Spotify needs to know where to send it.
 
  - Click 'Edit Settings'
+
+![Screen Shot 2022-08-14 at 18 57 36](https://user-images.githubusercontent.com/50697488/184549014-548d6afa-cc49-4ea8-b77b-64fdb48acdc6.png)
+
  - Copy and paste `https://jordantgray.uk/SplashX6/spotify-callback` into the 'Redirect URL' section
  - Click 'add'
 
@@ -56,19 +59,21 @@ These two pieces of text are your keys. **Don't share them with anyone.**
 
  - When prompted, copy and paste your ID and secret.
 
-![Screen Shot 2022-08-13 at 17 48 25](https://user-images.githubusercontent.com/50697488/184503360-6fb1f3b2-0928-497e-834a-fcad72751ca9.png)
+![Screen Shot 2022-08-14 at 18 56 46](https://user-images.githubusercontent.com/50697488/184548998-fe89fd76-ebbd-4d9c-8b5b-1af62cae6e15.png)
 
 ## Step 3 : Consent & Authentication
 
-Now that the IDE has the keys, it will request permission from Spotify to connect.
+Now that the IDE has the keys, it will request permission from Spotify to access your information.
 
-Spotify will confirm this with you first, and it will tell you what data the IDE will be able to request from your account.
+*Spotify will confirm this with you first.*
 
  - After entering your spotify details, the IDE should have opened a browser.
 
+Spotify is now telling you what data the IDE will be able to access, and asking if you're okay to with it.
+
 ![Screen Shot 2022-08-13 at 17 59 41](https://user-images.githubusercontent.com/50697488/184503753-20ebb9e2-76bf-4f29-8f0b-0dec0769cb05.png)
 
- - Read the permissions requested by IDE, and consent.
+ - Read what information can be accessed, and consent.
  - Copy the code that appears in your browser.
 
 > Note that the page that displays the code was made for my game, Splash X6. Until i can be bothered to make a duplicate for this project, it will say `Spotify for Splash X6`. *This is okay.*
