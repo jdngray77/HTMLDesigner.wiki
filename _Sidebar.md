@@ -9,7 +9,7 @@
 ## Other Features
 * [Spotify](https://github.com/jdngray77/HTMLDesigner/wiki/Spotify)
 * [Visual Scripting](https://github.com/jdngray77/HTMLDesigner/wiki/Visual-Scripting)
-* [Stand-alone Tag Editing](https://github.com/jdngray77/HTMLDesigner/wiki/Standalone-Edit-Mode)
+* [Stand-alone Element Editing](https://github.com/jdngray77/HTMLDesigner/wiki/Standalone-Edit-Mode)
 
 # Developer's Information
 * [CSS Property Sheet](https://github.com/jdngray77/HTMLDesigner/wiki/CSS-Property-Sheet)
