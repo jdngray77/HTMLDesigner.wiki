@@ -12,9 +12,7 @@ You'll notice the editor change.
 
 ## A brief tour
 
-When the editor is in stand
-![Screen Shot 2022-09-19 at 21 54 43](https://user-images.githubusercontent.com/50697488/191114726-067149df-4167-482f-8922-9c591e4d3004.png)
-alone edit mode, the editor's view will show only a a single color, with your item in the centre.
+When the editor is in stand alone edit mode, the editor's view will show only a a single color, with your item in the centre.
 
 ![Screen Shot 2022-09-19 at 21 48 40](https://user-images.githubusercontent.com/50697488/191114675-eecb8bf0-f530-4242-9697-3a7b9d0830b7.png)
 
