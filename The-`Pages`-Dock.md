@@ -2,7 +2,7 @@ The 'Pages' dock shows you a list of all the folders and pages in your project, 
 
 These pages formulate your site.
 
-You can use this dock to quickly navigate to any page in your project, or perform some management tasks on them.
+You can use this dock to quickly organise and navigate pages in your project.
 
 ![Example layout of pages](https://user-images.githubusercontent.com/50697488/190933923-448083ff-f48e-4048-bf94-625d5f0c59a2.png)
 
