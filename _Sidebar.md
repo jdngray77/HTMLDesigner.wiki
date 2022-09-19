@@ -16,9 +16,7 @@
 
 # Developer's Information
 * [CSS Property Sheet](https://github.com/jdngray77/HTMLDesigner/wiki/CSS-Property-Sheet)
-
 * [Registries](https://github.com/jdngray77/HTMLDesigner/wiki/Registries)
-
 * [Other Technical Systems](https://github.com/jdngray77/HTMLDesigner/wiki/Technical-Systems)
 
 # Other 
