@@ -1,5 +1,6 @@
 # User's Guide
 * [Getting Started](https://github.com/jdngray77/HTMLDesigner/wiki/A-Users-Guide-To-Getting-Started)
+* [IDE Layout](https://github.com/jdngray77/HTMLDesigner/wiki/IDE-layout)
 * [Features](https://github.com/jdngray77/HTMLDesigner/wiki/IDE-Features)
 
 ## Docks
