@@ -40,7 +40,7 @@ At the top of the window (on Windows & linux) or on the system Menu Bar (on Mac)
 
 Just like any other programme, this offers a range of options, tools and settings.
 
-# The Status Bar
+## The Status Bar
 
 At the bottom of the window is the status bar.
 
