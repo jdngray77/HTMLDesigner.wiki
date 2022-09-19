@@ -25,5 +25,5 @@ You'll be presented with a text field, where you can edit the text content of th
 
 ### See also 
 
-* [Stand-alone edit mode](/docs/TagHierarchy.md)
+* [Stand-alone edit mode](https://github.com/jdngray77/HTMLDesigner/wiki/Standalone-Edit-Mode)
 * [Prefabricated Elements](/docs/TagHierarchy.md)
