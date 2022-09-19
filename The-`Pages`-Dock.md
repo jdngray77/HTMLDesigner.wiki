@@ -92,3 +92,10 @@ The page *should* be opened in the default web browser.
 
 Again, if this should not work the method mentioned above can be used to locate the file in the `HTML` directory and open it in a web browser manually.
 
+# Choosing a startup page
+
+A page may be selected to be loaded straight away when the project is opened. By default, this is `index.html`.
+
+Right click on the page you want to be the startup page and select `Set as startup page`.
+
+
