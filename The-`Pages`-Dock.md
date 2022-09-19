@@ -1,4 +1,4 @@
-The 'Pages' dock shows you a list of all the folder and pages in your project, just as they appear on your hard drive (including folders).
+The 'Pages' dock shows you a list of all the folders and pages in your project, just as they appear on your hard drive.
 
 These pages formulate your site.
 
