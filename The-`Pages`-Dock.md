@@ -28,11 +28,11 @@ You'll be prompted to provide a name for your new page.
 
 ![Screen Shot 2022-09-19 at 01 10 41](https://user-images.githubusercontent.com/50697488/190933977-a79365e0-d179-44c4-a6d9-264633dee68d.png)
 
-Assuming you've provided a valid name, the file will be created. It's visible in the Pages dock, and it will automatically open in the editor.
+Assuming you've provided a valid name, the file will be created. It's visible in the Pages dock, and it will automatically be opened in the editor.
 
 # Deleting a Page
 
-Right click on the page you want to delete and select `Delete Page`.
+Right click on the page you wish to delete and select `Delete Page`.
 
 > Be aware that this does not currently update references to assets or links between pages.
 
