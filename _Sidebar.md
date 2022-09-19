@@ -6,7 +6,7 @@
 * [Pages](https://github.com/jdngray77/HTMLDesigner/wiki/The-%60Pages%60-Dock)
 * [Tag Hierarchy](https://github.com/jdngray77/HTMLDesigner/wiki/The-%60Tag-Hierarchy%60-Dock)
 
-## Features
+## Other Features
 * [Spotify](https://github.com/jdngray77/HTMLDesigner/wiki/Spotify)
 * [Visual Scripting](https://github.com/jdngray77/HTMLDesigner/wiki/Visual-Scripting)
 
