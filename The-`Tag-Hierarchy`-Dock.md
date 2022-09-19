@@ -1,4 +1,4 @@
-The `Tag Hierarchy` dock is a tree view of the elements in the current web page, in the order they appear in the page.
+The `Tag Hierarchy` dock is a tree view of the elements (tags) in the current web page, in the order they appear in the page.
 
 ![Screen Shot 2022-09-19 at 21 34 06](https://user-images.githubusercontent.com/50697488/191111397-adbc5d64-dfac-433b-9f30-c97b46858606.png)
 
