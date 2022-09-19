@@ -1,5 +1,3 @@
-# The 'Pages' Dock
-
 The 'Pages' dock shows you a list of all the folder and pages in your project, just as they appear on your hard drive (including folders).
 
 These pages formulate your site.
