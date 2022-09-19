@@ -13,6 +13,8 @@ To open a page, simply click it in the Pages dock. It will be loaded, and will b
 
 If the page is already open in the editor, it will just become the active document.
 
+Clicking on a folder will have no effect.
+
 # Creating a new Page
 
 Initially in a new project there is one page titled `index.html`.
