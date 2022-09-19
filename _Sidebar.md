@@ -8,11 +8,11 @@
 * [Tag Hierarchy](https://github.com/jdngray77/HTMLDesigner/wiki/The-%60Tag-Hierarchy%60-Dock)
 
 ## Other Features
-* [Spotify](https://github.com/jdngray77/HTMLDesigner/wiki/Spotify)
 * [Visual Scripting](https://github.com/jdngray77/HTMLDesigner/wiki/Visual-Scripting)
 * [Stand-alone Element Editing](https://github.com/jdngray77/HTMLDesigner/wiki/Standalone-Edit-Mode)
 * [Live Server](https://github.com/jdngray77/HTMLDesigner/wiki/The-Live-Server)
 * [Run Anything](https://github.com/jdngray77/HTMLDesigner/wiki/Run-Anything)
+* [Spotify](https://github.com/jdngray77/HTMLDesigner/wiki/Spotify)
 
 # Developer's Information
 * [CSS Property Sheet](https://github.com/jdngray77/HTMLDesigner/wiki/CSS-Property-Sheet)
