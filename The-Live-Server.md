@@ -11,5 +11,6 @@ This will not stop until the server is stopped with `Menu > Tools > Live Server 
 Within the registry, the following keys exist to alter the behaviour of the server :
 
 `WEB_SERVER_REFRESH_DELAY_INT` - The delay in seconds between each refresh of the page. Default is 0.
+
 `WEB_SERVER_PORT_INT` - The port to serve the page on. Default is 8080.
 
