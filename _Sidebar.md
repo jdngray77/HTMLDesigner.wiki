@@ -13,6 +13,7 @@
 * [Live Server](https://github.com/jdngray77/HTMLDesigner/wiki/The-Live-Server)
 * [Run Anything](https://github.com/jdngray77/HTMLDesigner/wiki/Run-Anything)
 * [Spotify](https://github.com/jdngray77/HTMLDesigner/wiki/Spotify)
+* [Key Bindings](https://github.com/jdngray77/HTMLDesigner/wiki/Key-bindings)
 
 # Developer's Information
 * [CSS Property Sheet](https://github.com/jdngray77/HTMLDesigner/wiki/CSS-Property-Sheet)
