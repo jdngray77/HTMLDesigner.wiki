@@ -30,6 +30,8 @@ For example :
 
 `Menu > Editor > Save`, and `Menu > HTML Designer > Debug > IDE > Throw and exception`.
 
+Menu item key bindings are assigned into JavaFX as accellerators through [`MenuItem.accellerator`](). This causes the key binding to be displayed on the MenuBar, and provides user feedback when pressed if supported.
+
 ### Enumerated key events
 
 For global events triggered by key bindings, the name of the enumerated event is the target.
@@ -57,6 +59,8 @@ Then, to trigger the editor switching the [EditorManager]() binds to the event
 ```Kotlin
 bindKey(KeyBindings.KeyEvent.EDITOR_NEXT) { nextEditor() }
 ```
+
+These key bindings are assigned into JavaFX as accellerators through the main scene.
 
 To summarise, to create a global key event : 
 
